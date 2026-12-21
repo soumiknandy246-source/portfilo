@@ -6,7 +6,7 @@
 <link rel="preload" as="image" href="img/cover.webp" media="(min-width:641px)" fetchpriority="high">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sconto KYS — Case study · Soumik.N</title>
-<meta name="claude:search" content="A dark, single-column product design case study page for a student verification (KYS) redesign in the Sconto app. Readers scroll through the problem, funnel data, user quotes, onboarding, home screen, DigiLocker, ID card and selfie verification chapters with phone mockups and system diagrams. Portfolio case study, UX case study page.">
+<meta name="claude:search" content="A dark, single-column product design case study page for a student verification (KYS) redesign in the Sconto app. Readers scroll through the problem, student comments, onboarding, home screen, DigiLocker, ID card and selfie verification chapters with phone mockups and system diagrams. Portfolio case study, UX case study page.">
 <style>
 /* ------------------------------------------------------------------
    Layout + type follow dsnikhil.com/work/drape (measured):
@@ -251,77 +251,6 @@ b,strong{font-weight:700;color:var(--t1)}
     <div class="tile on"><span class="sq"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg></span><div><p class="ti">Perks unlocked</p><p class="ds">Card, offers, deals</p></div></div>
   </div>
 
-  <!-- what is happening -->
-  <style>
-  .happen{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:32px;align-items:center}
-  .qline{font:italic 500 20px/30px var(--sans);color:var(--gold)}
-  @media (max-width:640px){.happen{grid-template-columns:1fr}.happen img{max-width:260px}}
-  </style>
-  <h2 class="h2m mt-14" style="color:var(--t3)">What is happening?</h2>
-  <div class="happen mt-6">
-    <div>
-      <p class="lead">It started with a number that didn't add up. students were downloading Sconto every month, but [card activations were barely moving]. Students clearly wanted the perks. So where were they going?</p>
-      <p class="qline mt-6">I went looking for a hard step. What I found was a screen nobody knew how to start."</p>
-    </div>
-    <img src="img/illus-lost.webp" width="248" height="241" alt="Illustration of a confused student standing on cracked ground, looking around with question marks">
-  </div>
-
-  <!-- amplitude funnel -->
-  <style>
-  .amp .frame{border-radius:0;padding:12px;margin-top:20px}
-  .chart{background:#fff;border-radius:0;font-family:Inter,var(--sans)}
-  .chart svg{display:block;width:100%;height:auto}
-  .cap{text-align:center;max-width:none}
-  </style>
-  <figure class="mcard amp mt-8">
-    <div class="mcard-head"><span class="pill orange">Amplitude Data</span><span class="ver">Sconto v1.0</span></div>
-    <div class="frame dashed">
-      <div class="chart">
-        <svg viewBox="0 0 778 451" role="img" aria-label="KYS funnel, old experience: 100% opened KYS home (2,548), 40.0% tapped a step (1,019), 28.0% submitted college ID (713), 17.5% verified Aadhaar (446), 16.0% completed selfie and KYS (408). 60% left without tapping a single step.">
-          <text x="27.5" y="41" font-size="18" font-weight="600" fill="#111">KYS funnel · old experience</text>
-          <rect x="534" y="28" width="13" height="13" rx="3" fill="#2A7DE1"/><text x="554" y="39.5" font-size="15" fill="#555">Converted</text>
-          <rect x="646" y="28" width="13" height="13" rx="3" fill="#CFE3FB"/><text x="666" y="39.5" font-size="15" fill="#555">Dropped off</text>
-          <g stroke="#E8E8E8"><line x1="78" x2="745" y1="88" y2="88"/><line x1="78" x2="745" y1="154" y2="154"/><line x1="78" x2="745" y1="220" y2="220"/><line x1="78" x2="745" y1="286" y2="286"/></g>
-          <g font-size="12" fill="#6B6B6B" text-anchor="end"><text x="68" y="92">100%</text><text x="68" y="158">75%</text><text x="68" y="224">50%</text><text x="68" y="290">25%</text><text x="68" y="356">0%</text></g>
-          <g fill="#CFE3FB"><rect x="261" y="88" width="36" height="156" rx="3"/><rect x="394" y="246.4" width="36" height="29.7" rx="3"/><rect x="527" y="278.1" width="36" height="25.7" rx="3"/><rect x="661" y="305.8" width="36" height="2" rx="1"/></g>
-          <g fill="#2A7DE1"><rect x="127" y="88" width="36" height="264" rx="3"/><rect x="261" y="246.4" width="36" height="105.6" rx="3"/><rect x="394" y="278.1" width="36" height="73.9" rx="3"/><rect x="527" y="305.8" width="36" height="46.2" rx="3"/><rect x="661" y="309.8" width="36" height="42.2" rx="3"/></g>
-          <line x1="78" x2="745" y1="352" y2="352" stroke="#BDBDBD"/>
-          <g font-size="15" font-weight="600" fill="#111" text-anchor="middle"><text x="145" y="73.5">100%</text><text x="279" y="237.5">40.0%</text><text x="412" y="269">28.0%</text><text x="545" y="296">17.5%</text><text x="679" y="300.5">16.0%</text></g>
-          <path d="M311 127.5h10l-5 8.5z" fill="#E5484D"/>
-          <g font-size="14" font-weight="600" fill="#111"><text x="328" y="137">60% left without</text><text x="328" y="155">tapping a single step</text></g>
-          <g font-size="13" fill="#333" text-anchor="middle">
-            <text x="145" y="373">Opened</text><text x="145" y="389">KYS home</text>
-            <text x="279" y="373">Tapped</text><text x="279" y="389">a step</text>
-            <text x="412" y="373">College ID</text><text x="412" y="389">submitted</text>
-            <text x="545" y="373">Aadhaar</text><text x="545" y="389">verified</text>
-            <text x="679" y="373">Selfie done</text><text x="679" y="389">= KYS complete</text>
-          </g>
-          <g font-size="13" fill="#8A8A8A" text-anchor="middle"><text x="145" y="411.5">2,548</text><text x="279" y="411.5">1,019</text><text x="412" y="411.5">713</text><text x="545" y="411.5">446</text><text x="679" y="411.5">408</text></g>
-        </svg>
-      </div>
-    </div>
-  </figure>
-  <p class="p cap mt-6">I opened Amplitude and built a funnel for every new student who reached the KYS home over 30 days. That's not what I found. <b>60% left before they even started.</b></p>
-
-  <!-- quote cards -->
-  <style>
-  .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .qc{background:var(--s1);border:1px solid rgba(247,226,34,.24);border-radius:0;padding:20px;display:flex;flex-direction:column}
-  .qc .n{font:600 12px/1 var(--mono);color:var(--t3)}
-  .qc .q{font:700 18px/25px var(--hand);color:var(--t1);margin-top:12px}
-  .qc .k{font:600 11px/1 var(--mono);letter-spacing:.12em;color:var(--t3);margin-top:auto;padding-top:20px}
-  .qc .i{font:500 14px/20px var(--sans);color:var(--gold);margin-top:8px}
-  @media (max-width:560px){.quotes{grid-template-columns:1fr}}
-  </style>
-  <div class="quotes mt-8">
-    <div class="qc"><p class="n">01</p><p class="q">“I thought it was a game, so I was waiting for it to start.”</p><p class="k">INSIGHT</p><p class="i">The map read as decoration, not interface.</p></div>
-    <div class="qc"><p class="n">02</p><p class="q">“Why does a discount app need my Aadhaar?”</p><p class="k">INSIGHT</p><p class="i">Asking without explaining felt like a red flag.</p></div>
-    <div class="qc"><p class="n">03</p><p class="q">“I typed my Aadhaar twice and the OTP never came.”</p><p class="k">INSIGHT</p><p class="i">Manual entry + OTP was the leakiest step.</p></div>
-    <div class="qc"><p class="n">04</p><p class="q">My photo got rejected again. What am I even doing wrong?</p><p class="k">INSIGHT</p><p class="i">Can be blurry or low light but student does not that.</p></div>
-  </div>
-
-  <hr class="rule mt-14">
-
   <!-- old screen -->
   <style>
   .old-p{color:#B9B9B9}
@@ -343,6 +272,25 @@ b,strong{font-weight:700;color:var(--t1)}
     <div class="mcard-head"><span class="pill red"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg>Old Screen</span><span class="ver">Sconto v1.0</span></div>
     <img class="phone single mt-6" src="img/old-screen.webp" width="300" height="610" alt="Old KYS screen: a board-game style map with milestone stones and signboards">
   </figure>
+
+  <!-- student comments -->
+  <style>
+  .said-h{font:600 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+  .said{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+  .said li{border-top:1px solid var(--rule);padding-top:12px}
+  .said .n{display:block;font:500 11px/1 var(--mono);letter-spacing:.12em;color:var(--t3)}
+  .said .q{font:600 16px/24px var(--hand);color:var(--t1);margin-top:10px}
+  .said .i{font:500 13px/19px var(--sans);color:var(--gold);margin-top:6px}
+  .said .i span{font:600 10px/1 var(--mono);letter-spacing:.14em;color:var(--t3);margin-right:8px;vertical-align:1px}
+  @media (max-width:560px){.said{grid-template-columns:1fr;gap:24px}}
+  </style>
+  <p class="said-h mt-14">What students said</p>
+  <ul class="said">
+    <li><span class="n">01</span><p class="q">“I thought it was a game, so I was waiting for it to start.”</p><p class="i"><span>INSIGHT</span>The map read as decoration, not interface.</p></li>
+    <li><span class="n">02</span><p class="q">“Why does a discount app need my Aadhaar?”</p><p class="i"><span>INSIGHT</span>Asking without explaining felt like a red flag.</p></li>
+    <li><span class="n">03</span><p class="q">“I typed my Aadhaar twice and the OTP never came.”</p><p class="i"><span>INSIGHT</span>Manual entry + OTP was the leakiest step.</p></li>
+    <li><span class="n">04</span><p class="q">My photo got rejected again. What am I even doing wrong?</p><p class="i"><span>INSIGHT</span>Can be blurry or low light but student does not that.</p></li>
+  </ul>
 
   <style>
   .hmw{background:#252525;border-radius:0;padding:24px 28px;font:500 20px/30px var(--sans);color:var(--t1)}

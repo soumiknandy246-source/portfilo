@@ -49,9 +49,9 @@ code,.mono{font-family:var(--mono)}
 .count{font:600 13px/16px var(--mono);letter-spacing:.08em;color:var(--y)}
 .count.line{display:flex;align-items:center;gap:12px;text-transform:uppercase;color:var(--t3)}
 .count.line::before{content:"";width:24px;height:1px;background:currentColor;opacity:.7}
-.h2{font:700 27px/31px var(--sans);letter-spacing:-.01em;color:var(--t1);text-wrap:balance}
+.h2{font:600 27px/31px var(--sans);letter-spacing:-.01em;color:var(--t1);text-wrap:balance}
 .h2m{font:700 27px/31px var(--mono);letter-spacing:.01em;text-transform:uppercase;color:var(--t3)}
-.h3{font:700 19px/23px var(--sans);color:var(--t1)}
+.h3{font:600 19px/23px var(--sans);color:var(--t1)}
 .lead{font:500 20px/30px var(--sans);color:var(--t1);max-width:640px}
 .p{font:500 17px/28px var(--sans);color:var(--t3);max-width:640px}
 .p+.p,.lead+.p{margin-top:24px}
@@ -696,6 +696,9 @@ details.data td,details.data th{padding:6px 14px 6px 0;text-align:left;border-bo
 .sx .trow .rf{font-family:var(--fb);font-variant-numeric:tabular-nums}
 .sx .ill{font-family:"JetBrains Mono",monospace}
 .sx .undo span{color:var(--text-brand)}
+/* v4: weight cap. Headings and big numbers 600, nothing heavier */
+.sx .tbar .tt,.sx .tb .tt,.sx .sheet2 .t,.sx .deal .dbig,.sx .bal .v,.sx .conv .v,.sx .load b,
+.sx .rw,.sx .flat,.sx .t-over,.sx .chip.hl b,.sx .cal span.on,.sx .note .ni,.sx .coin{font-weight:600}
 .sx .undo .ut2{display:block;color:var(--text-brand)}
 
 /* ===== Figma canvas boards ===== */
@@ -805,7 +808,7 @@ details.data td,details.data th{padding:6px 14px 6px 0;text-align:left;border-bo
 @font-face{font-family:"Poppins";src:url(fonts/poppins-500.woff2) format("woff2");font-weight:500;font-display:swap}
 .step-h{display:flex;align-items:baseline;gap:14px}
 .step-h .n{font:700 34px/1 var(--cav);color:var(--gold);flex:none;width:28px}
-.step-h h3{font:700 21px/27px var(--sans);color:var(--t1)}
+.step-h h3{font:600 21px/27px var(--sans);color:var(--t1)}
 .step-b{margin-left:42px}
 @media (max-width:640px){.step-b{margin-left:0}}
 
