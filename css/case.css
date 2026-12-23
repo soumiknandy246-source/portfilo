@@ -427,3 +427,6 @@ body.case .pill2 span,body.case .pill2 span.on,body.case .tgl,body.case span.tgl
 .chero .hmet .ey2{margin:0 0 12px}
 .chero .hmet .ey2+.metrics{margin-top:0}
 .case .chero .hmet .metric{justify-content:flex-start}
+/* KYS selfie player: the same plain stroke frame */
+.case .bezel{padding:10.8px;border-radius:51px;background:#121214;box-shadow:0 14px 32px rgba(23,20,10,.24),0 4px 10px rgba(23,20,10,.12)}
+.case .bezel :is(.vp,.vp video,.vp-hit){border-radius:40px!important}
