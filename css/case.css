@@ -423,3 +423,7 @@ body.case .pill2 span,body.case .pill2 span.on,body.case .tgl,body.case span.tgl
 .flow3 .tap::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #F2323A;opacity:0;animation:tapp 1.8s ease-out infinite}
 @keyframes tapp{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.8);opacity:0}}
 @media (prefers-reduced-motion:reduce){.flow3 .tap::before{animation:none}}
+/* Yukin hero: the feature discovery results under the project info */
+.chero .hmet .ey2{margin:0 0 12px}
+.chero .hmet .ey2+.metrics{margin-top:0}
+.case .chero .hmet .metric{justify-content:flex-start}
