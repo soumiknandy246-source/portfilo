@@ -269,34 +269,6 @@ button{font:inherit;color:inherit}
   .art.ph .iph{--pw:52cqw;top:9cqw}
   .fmeta{font-size:13px}.pill{height:24px;font-size:12px;padding:0 9px}
 }
-/* ---------- loader */
-html.ld{overflow:hidden}
-html.ld .rail .name i,html.ld .rail .name span{animation-play-state:paused}
-#ld{position:fixed;inset:0;z-index:100;background:#F2323A;color:#fff;display:grid;place-items:center;cursor:pointer;animation:ldfail 0s 5s forwards}
-#ld[hidden]{display:none}
-@keyframes ldfail{to{visibility:hidden;pointer-events:none}}
-.ld-g{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--c,1),1fr);grid-template-rows:repeat(var(--r,1),1fr)}
-.ld-g i{background:#F2323A;box-shadow:0 0 0 .75px #F2323A;transition:transform .38s cubic-bezier(.7,0,.3,1),background .2s}
-.ld-g i.bl{background:#FF5A60;box-shadow:0 0 0 .75px #FF5A60}
-#ld.out{background:transparent;cursor:default}
-#ld.out .ld-g i{transform:scale(0);transition-delay:calc(var(--d)*22ms)}
-.ld-c{position:relative;z-index:1}
-.ld-sel{position:relative;padding:.05em .16em .1em;outline:1.5px solid #0D99FF;outline-offset:0;animation:ldsel .45s .4s both}
-.ld-sel b{position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid #0D99FF;animation:ldfade .3s .55s both}
-.ld-sel b:nth-of-type(1){left:-5px;top:-5px}.ld-sel b:nth-of-type(2){right:-5px;top:-5px}.ld-sel b:nth-of-type(3){left:-5px;bottom:-5px}.ld-sel b:nth-of-type(4){right:-5px;bottom:-5px}
-.ld-fn{position:absolute;left:-1.5px;bottom:calc(100% + 1px);background:#0D99FF;color:#fff;font:500 12px/1 var(--mono,ui-monospace,monospace);padding:5px 7px;border-radius:3px 3px 0 0;white-space:nowrap;animation:ldfade .3s .5s both}
-.ld-dim{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);background:#0D99FF;color:#fff;font:500 11.5px/1 var(--mono,ui-monospace,monospace);padding:4px 7px;border-radius:4px;white-space:nowrap;font-variant-numeric:tabular-nums;animation:ldfade .3s .55s both}
-.ld-nm{font:400 clamp(64px,11vw,200px)/.86 var(--serif);letter-spacing:-.03em;text-align:center}
-.ld-nm i,.ld-nm span{display:block;animation:ldup .9s var(--ease) both}
-.ld-nm span{animation-delay:.1s}
-.ld-n{position:absolute;z-index:1;left:var(--gx);right:var(--gx);bottom:clamp(20px,4vh,40px);display:flex;justify-content:space-between;align-items:flex-end;font:500 12px/1 var(--sans);letter-spacing:2.4px;text-transform:uppercase}
-.ld-n b{font:400 clamp(48px,5vw,84px)/.8 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.ld-n b::after{content:"%";font-size:.4em;margin-left:.06em}
-#ld.out .ld-c,#ld.out .ld-n{opacity:0;transform:translateY(-14px);transition:opacity .3s,transform .4s var(--ease)}
-@keyframes ldup{from{transform:translateY(36%);opacity:0}}
-@keyframes ldfade{from{opacity:0}}
-@keyframes ldsel{from{outline-color:transparent}}
-@media (max-width:640px){.ld-n span{display:none}.ld-sel b{width:7px;height:7px}}
 /* KYS cover: the whole phone shows, playing the flow on a loop */
 .iph .sc video{display:block;width:100%;height:100%;object-fit:cover}
 .art.vid{--pw:min(28cqw,calc((100svh - var(--top,0px) - 230px) / 2.05));--ph:calc(var(--pw) * 2.047)}
