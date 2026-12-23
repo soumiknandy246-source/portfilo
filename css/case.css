@@ -402,3 +402,11 @@ main,.cfoot{overflow-x:clip}
 .case .chero .cv>img{border-radius:20px!important}
 .case .sbox img{border-radius:16px 16px 0 0!important}
 .case .blocks i{border-radius:6px!important}
+.case .bezel :is(.vp,.vp video){border-radius:37px!important}
+body.case .pill2 span,body.case .pill2 span.on,body.case .tgl,body.case span.tgl.on{border-radius:999px!important}
+/* Scoins and Brands hero results: the same plain text as KYS, with a small unit after the number */
+.case .chero .metric .v .u{font-size:.5em;font-weight:500;color:var(--mute);margin-left:.15em;letter-spacing:0}
+.case .chero .metric .v .to{color:var(--ink)!important}
+@media (max-width:560px){.case .chero .metric .v .u{display:block;margin:4px 0 0 0;font-size:.56em}.case .chero .metric .v.inl .from{display:inline;margin:0 1px 0 0}.case .chero .metric .v.inl .ic{display:inline-block}}
+/* Sconto Core hero: the drawn cover in place of the old picture */
+.chero .cv.wideimg>.art.dsx{width:100%;aspect-ratio:1.6;border-radius:24px!important;box-shadow:0 1px 0 rgba(23,24,26,.04),0 24px 60px -28px rgba(107,67,0,.35)}

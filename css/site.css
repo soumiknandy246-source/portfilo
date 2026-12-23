@@ -447,3 +447,37 @@ button{font:inherit;color:inherit}
 .pj .gpx .gp-a,.pj .gpx .gp-b{transition:transform .7s var(--ease)}
 .pj:hover .gpx .gp-a{transform:translateY(-1cqw)}
 .pj:hover .gpx .gp-b{transform:translateY(-2cqw)}
+/* Sconto Core cover, drawn: eight yellows, one token, every screen */
+.art.dsx{background:#FFF3CF}
+.art.dsx>svg{position:absolute;inset:0;width:100%;height:100%;display:block;transition:transform .7s var(--ease)}
+.pj:hover .art.dsx>svg{transform:scale(1.025)}
+.dsx .grain{opacity:.32}
+.dsx text{font-family:"Google Sans Flex",var(--sans),system-ui,sans-serif;fill:#17181A}
+.dsx .cap{font:500 12.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:1.6px;fill:#C43D00}
+.dsx .hd{font:italic 400 33px "Instrument Serif",Georgia,serif}
+.dsx .hx{font:400 15px "JetBrains Mono",ui-monospace,monospace;fill:#6B6255}
+.dsx .hx.on{fill:#17181A;font-weight:500}
+.dsx .nm{font:500 22px "JetBrains Mono",ui-monospace,monospace}
+.dsx .sb{font-size:13.5px;fill:#7A6F5E}
+.dsx .sem{font:500 15px "JetBrains Mono",ui-monospace,monospace;fill:#fff}
+.dsx .bt{font-size:19px;font-weight:600}
+.dsx .tb{font-size:15px;font-weight:600}
+.dsx .lb{font-size:17.5px;font-weight:500}
+.dsx .lb.sm{font-size:15px}
+.dsx .st{font:400 20px "Kalam","Caveat",cursive}
+.dsx .who{font-size:12.5px;font-weight:600;fill:#fff}
+.dsx .pl,.dsx .pr{fill:none;stroke:#C43D00;stroke-width:8;stroke-linecap:round;stroke-dasharray:.01 150;stroke-dashoffset:0;opacity:0}
+.dsx .pl:not(.k){stroke:#E0873F}
+.dsx .pl{animation:dsx-l 6s linear infinite}
+.dsx .pr{animation:dsx-r 6s linear infinite}
+@keyframes dsx-l{0%{stroke-dashoffset:0;opacity:0}2%{opacity:1}19%{stroke-dashoffset:-100;opacity:1}20%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes dsx-r{0%,24%{stroke-dashoffset:0;opacity:0}25%{opacity:1}40%{stroke-dashoffset:-100;opacity:1}41.5%,100%{stroke-dashoffset:-100;opacity:0}}
+.dsx .tk{transform-box:fill-box;transform-origin:50% 50%;animation:dsx-tk 6s ease-in-out infinite}
+@keyframes dsx-tk{0%,19%{transform:scale(1)}23%{transform:scale(1.03)}30%,100%{transform:scale(1)}}
+.dsx .gl{opacity:0;animation:dsx-gl 6s ease-out infinite}
+@keyframes dsx-gl{0%,39%{opacity:0}44%{opacity:.7}62%,100%{opacity:0}}
+.dsx .cp{transform-box:fill-box;transform-origin:0 50%;animation:dsx-cp 6s ease-out infinite}
+@keyframes dsx-cp{0%,39%{transform:translateX(0)}44%{transform:translateX(5px)}54%,100%{transform:translateX(0)}}
+.dsx .cur{transform-box:fill-box;transform-origin:0 0;animation:dsx-cur 6s ease-in-out infinite}
+@keyframes dsx-cur{0%,100%{transform:translate(0,0)}12%{transform:translate(-4px,4px)}15%{transform:translate(-4px,4px) scale(.9)}18%{transform:translate(-4px,4px)}50%{transform:translate(5px,-3px)}}
+@media (prefers-reduced-motion:reduce){.dsx *{animation:none!important}.dsx .pl,.dsx .pr,.dsx .gl{opacity:0!important}}
