@@ -410,3 +410,7 @@ body.case .pill2 span,body.case .pill2 span.on,body.case .tgl,body.case span.tgl
 @media (max-width:560px){.case .chero .metric .v .u{display:block;margin:4px 0 0 0;font-size:.56em}.case .chero .metric .v.inl .from{display:inline;margin:0 1px 0 0}.case .chero .metric .v.inl .ic{display:inline-block}}
 /* Sconto Core hero: the drawn cover in place of the old picture */
 .chero .cv.wideimg>.art.dsx{width:100%;aspect-ratio:1.6;border-radius:24px!important;box-shadow:0 1px 0 rgba(23,24,26,.04),0 24px 60px -28px rgba(107,67,0,.35)}
+/* Scoins iterations: the cover's ring background in place of the flat blue */
+.pic.rg{container-type:inline-size;background:#EEF3FF;--cy:58%}
+.pic.rg .abg.v3 .pat{width:310cqw;height:310cqw}
+.pic.rg>img{z-index:2}
