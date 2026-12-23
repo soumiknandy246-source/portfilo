@@ -380,3 +380,25 @@ main,.cfoot{overflow-x:clip}
 .case .chero .metric .v .from,.case .chero .metric .v .ic{color:var(--mute)!important;opacity:1}
 .case .chero .metric .k{color:var(--mute);font-size:clamp(13px,.95vw,15px)}
 @media (max-width:560px){.case .chero .hmet .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.case .chero .metric .v{font-size:clamp(20px,6.4vw,28px)!important}.case .chero .metric .v .from{display:block;margin:0 0 4px}.case .chero .metric .v .ic{display:none}}
+/* ---------- rounded corners everywhere in the case studies (replaces the old square look) */
+/* labels, chips, small badges */
+.case :is(.tb,.tg,.tix .tg,span.st,.rib,.tchip,.selx,.ut,p.on,span.on,.mails span,.snap span,.glowtag,.metric .badge){border-radius:10px!important}
+.case :is(em.no,em.d-ok,.vp-tip){border-radius:6px!important}
+.case :is(.sq40,i.sq,.d-sec pre){border-radius:10px!important}
+/* buttons */
+.case :is(.tog button,.btns a,.btn,a.btn,.zv-x){border-radius:99px!important}
+.case .totop{border-radius:50%!important}
+/* tiles, cards, small boxes */
+.case :is(.tile,.fact,.metric,.kpi,.st,.think,.aside,.fromamp,.zg,.miss,.keep,.y8>div,.sw>div,.d,.trow,.lrow,.cols,.grammar,.note,.stk,.lay,.stats3>div,.proc>li,.tix>li){border-radius:16px!important}
+/* bigger boxes and frames */
+.case :is(.chain,.aloud,.pic,.frame,.sticky,.chat,.code,.vars,.fam3>div,.sfr,.props,.dev,.hf,.stage,.lmf,.vpan,.sbox,.nextc2){border-radius:20px!important}
+.case :is(.panel,.board,.tframe,.canvas,.fg){border-radius:24px!important}
+/* bars that sit along the top of a frame: round only their top corners */
+.case :is(.fg-bar,.hf-top,.d-tb,.tbar,.bh){border-radius:14px 14px 0 0!important}
+.case .fg>.fg-bar:first-child{border-radius:24px 24px 0 0!important}
+.case .hf>.hf-top:first-child{border-radius:20px 20px 0 0!important}
+/* pictures and videos */
+.case :is(img.zv-able,img.shot,img.up,img.ph1,.sbox img,.vp video,.vp){border-radius:16px!important}
+.case .chero .cv>img{border-radius:20px!important}
+.case .sbox img{border-radius:16px 16px 0 0!important}
+.case .blocks i{border-radius:6px!important}
