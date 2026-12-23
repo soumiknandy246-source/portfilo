@@ -116,7 +116,7 @@
     const lay = () => {
       raf = 0;
       const top = parseFloat(getComputedStyle(folders[0]).top) || 0, vh = innerHeight;
-      const p = folders.map(f => Math.min(1, Math.max(0, 1 - (f.getBoundingClientRect().top - top) / (vh * .6))));
+      const p = folders.map(f => f.hidden ? 0 : Math.min(1, Math.max(0, 1 - (f.getBoundingClientRect().top - top) / (vh * .6))));
       const lift = Math.min(innerWidth < 981 ? 15 : 40, (top - 10) / 3);
       fins.forEach((el, i) => {
         let d = 0; for (let j = i + 1; j < p.length; j++) d += p[j];
@@ -128,6 +128,20 @@
       });
     };
     const ask = () => { if (!raf) raf = requestAnimationFrame(lay); };
+    /* rail filters: Fintech, Agentic AI, Concept project; press again to show everything */
+    const rf = $$('[data-rf]');
+    const apply = (f, first) => {
+      rf.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.rf === f)));
+      folders.forEach(el => {
+        const on = !f || (el.dataset.f || '').split(' ').includes(f); el.hidden = !on;
+        el.classList.remove('rf-in'); if (on && !first && !reduce) { void el.offsetWidth; el.classList.add('rf-in'); }
+      });
+      try { history.replaceState(null, '', f ? '#' + f : location.pathname + location.search); } catch (e) {}
+      if (!first) scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      ask();
+    };
+    rf.forEach(b => b.addEventListener('click', () => apply(b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.rf)));
+    { const h = location.hash.slice(1); if (rf.some(b => b.dataset.rf === h)) apply(h, true); }
     if (!reduce) { addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); lay(); }
   }
 
