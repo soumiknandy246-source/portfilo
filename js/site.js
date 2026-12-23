@@ -14,11 +14,11 @@
     tick(); setInterval(tick, 10000);
   }
 
-  /* looping screen recordings: play only while on screen, not behind other cards and not under the loader */
+  /* looping screen recordings: play only while on screen, and not behind other cards */
   const vids = $$('video[data-loop]');
   const sync = v => {
     if (v.dataset.vis === '1' && !v.dataset.got) { v.dataset.got = '1'; v.preload = 'auto'; v.load(); }
-    const go = v.dataset.vis === '1' && v.dataset.cov !== '1' && !document.documentElement.classList.contains('ld');
+    const go = v.dataset.vis === '1' && v.dataset.cov !== '1';
     if (go) { v.muted = true; if (v.paused) v.play().catch(() => {}); } else if (!v.paused) v.pause();
   };
   /* KYS cover: keep the two speech bubbles beside the phone in step with the video */
@@ -129,38 +129,6 @@
     };
     const ask = () => { if (!raf) raf = requestAnimationFrame(lay); };
     if (!reduce) { addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); lay(); }
-  }
-
-  /* home loader: red pixels, a Figma selection round the name, then the pixels fold away corner to corner */
-  const ld = $('#ld');
-  if (ld && !ld.hidden) {
-    try { sessionStorage.setItem('sn-ld', '1'); } catch (e) {}
-    const g = $('.ld-g', ld), cell = innerWidth < 640 ? 52 : 78;
-    const c = Math.ceil(innerWidth / cell), r = Math.ceil(innerHeight / cell);
-    g.style.setProperty('--c', c); g.style.setProperty('--r', r);
-    let h = ''; for (let y = 0; y < r; y++) for (let x = 0; x < c; x++) h += `<i style="--d:${x + y}"></i>`;
-    g.innerHTML = h;
-    const cells = [...g.children];
-    const blink = setInterval(() => {
-      for (let k = 0; k < 7; k++) { const e = cells[Math.random() * cells.length | 0]; e.classList.add('bl'); setTimeout(() => e.classList.remove('bl'), 240); }
-    }, 110);
-    const num = $('.ld-n b', ld), dim = $('.ld-dim', ld), sel = $('.ld-sel', ld), t0 = performance.now();
-    let done = false;
-    const step = t => {
-      const k = Math.min(1, (t - t0) / 1450), e = 1 - Math.pow(1 - k, 3), b = sel.getBoundingClientRect();
-      num.textContent = Math.round(e * 100);
-      dim.textContent = `${Math.round(b.width * e)} × ${Math.round(b.height * e)}`;
-      if (k < 1 && !done) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-    const end = () => {
-      if (done) return; done = true; clearInterval(blink);
-      num.textContent = '100';
-      ld.classList.add('out'); document.documentElement.classList.remove('ld');
-      vids.forEach(v => { if (v.dataset.vis === '1') { try { v.currentTime = 0; } catch (e) {} sync(v); } });
-      setTimeout(() => ld.remove(), 380 + 22 * (c + r) + 120);
-    };
-    setTimeout(end, 1700); ld.addEventListener('click', end); addEventListener('keydown', end, { once: true });
   }
 
   /* project filters */
