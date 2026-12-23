@@ -481,3 +481,9 @@ button{font:inherit;color:inherit}
 .dsx .cur{transform-box:fill-box;transform-origin:0 0;animation:dsx-cur 6s ease-in-out infinite}
 @keyframes dsx-cur{0%,100%{transform:translate(0,0)}12%{transform:translate(-4px,4px)}15%{transform:translate(-4px,4px) scale(.9)}18%{transform:translate(-4px,4px)}50%{transform:translate(5px,-3px)}}
 @media (prefers-reduced-motion:reduce){.dsx *{animation:none!important}.dsx .pl,.dsx .pr,.dsx .gl{opacity:0!important}}
+/* phone frame: a plain, even black stroke with rounded corners, no buttons (store-mockup style) */
+.iph .fr{padding:3.6cqw;border-radius:17cqw;background:#121214;box-shadow:0 3.2cqw 7cqw rgba(23,20,10,.22),0 .9cqw 2cqw rgba(23,20,10,.12)}
+.iph .fr>i{display:none}
+.iph .bz{padding:0;background:none;border-radius:13.4cqw}
+.iph .sc{border-radius:13.4cqw}
+.gpx .iph .fr{box-shadow:0 4cqw 9cqw rgba(40,20,110,.35),0 1.2cqw 2.6cqw rgba(40,20,110,.22)}
