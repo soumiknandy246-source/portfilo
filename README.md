@@ -5,23 +5,25 @@ The full portfolio as a plain static website: HTML, CSS and JavaScript, with no 
 ## What's inside
 
 ```
-index.html            Home page (intro, work grid, 3D journey, footer)
-sconto.html           Sconto hub (KYS, Scoins, Design System, Brand Discovery)
-assets/               Home and hub images
-fonts/                Home page fonts
-js/                   Lenis smooth scroll + three.js (for the 3D journey)
+index.html            Home: name and contact rail, stacked project cards, opening loader
+projects.html         All projects, with filters
+about.html            About me
+sconto.html           Sconto hub (KYS, Scoins, Brands, Sconto Core)
+css/                  site.css (home, projects, about, hub) and case.css (case studies)
+js/                   site.js (cards, loader, looping videos) and case.js (case study players)
+fonts/                Self-hosted fonts
+img/                  Shared images
 work/
   kys/                Sconto KYS case study
   scoins/             Sconto Scoins case study
-  design-system/      Sconto Design System case study
-  brand-discovery/    Sconto Brand Discovery case study
+  brand-discovery/    Sconto Brands case study
+  design-system/      Sconto Core (design system) case study
   yukin/              Yukin case study
   grocery-pal/        Grocery Pal case study
-  finrow/             Finrow case study
-  ai-workflow/        How I design with AI
+  finrow/, ai-workflow/   Redirects to projects.html (these case studies were removed)
 ```
 
-Each case study folder is self-contained: its own `index.html`, `fonts/`, `img/` and any videos. The pages link to each other with relative links, so the site works under any domain.
+Each case study folder has its own `index.html`, `parts.css`, images and videos. Pages link to each other with relative links, so the site works under any domain.
 
 ## Run it on your computer
 
